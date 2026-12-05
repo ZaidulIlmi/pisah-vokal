@@ -1,0 +1,9 @@
+# Lingkungan Python (dipasang ulang lewat requirements.txt / jalankan.bat)
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Hasil pemisahan lagu
+hasil_pemisahan/

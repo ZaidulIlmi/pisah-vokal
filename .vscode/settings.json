@@ -1,0 +1,8 @@
+﻿{
+  "files.exclude": {
+    ".venv": true,
+    "**/__pycache__": true,
+    ".vscode": true
+  },
+  "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe"
+}
